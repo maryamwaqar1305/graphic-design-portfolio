@@ -1,22 +1,32 @@
-﻿# graphic-design-portfolio
-A modern, responsive graphic design portfolio built with HTML, CSS, and JavaScript. The website showcases a collection of creative projects, including social media posts, static designs, and YouTube thumbnails, with smooth animations and an elegant minimal interface.
+# Graphic Design Portfolio
 
-Features
-Responsive design for desktop, tablet, and mobile
-Clean and modern UI
-Interactive custom cursor
-Smooth scroll animations and reveal effects
-Portfolio gallery with category filters
-Image lightbox for viewing designs
-Dedicated portfolio page for all creative work
-Mobile-friendly navigation
-Contact section with social links
-Optimized for performance and accessibility
-Built With
-HTML5
-CSS3
-JavaScript (Vanilla)
-Project Structure
+A modern and responsive graphic design portfolio built with HTML, CSS, and JavaScript. This portfolio showcases my creative work through a clean interface, smooth animations, and an organized gallery of designs.
+
+## Preview
+
+![Portfolio Preview](assets/preview.png)
+
+## Features
+
+- Responsive design for all screen sizes
+- Smooth scroll and reveal animations
+- Custom cursor interactions
+- Filterable portfolio gallery
+- Image lightbox for project previews
+- Dedicated gallery page
+- Modern typography and minimalist layout
+- Optimized performance
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+
+## Project Structure
+
+```text
+.
 ├── index.html
 ├── portfolio.html
 ├── style.css
@@ -26,30 +36,46 @@ Project Structure
 │   ├── icons/
 │   └── fonts/
 └── README.md
-Sections
-Hero
-Featured Work
-Static Posts
-Thumbnails
-About
-Contact
-Complete Design Gallery
-Getting Started
-Clone the repository
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
 git clone https://github.com/your-username/graphic-design-portfolio.git
-Open the project folder.
-Run index.html using Live Server or open it directly in your browser.
-Customization
+```
 
-You can easily personalize the portfolio by:
+Navigate to the project folder:
 
-Replacing project images
-Updating personal information
-Editing colors and typography
-Adding new portfolio categories
-Modifying animations and transitions
-License
+```bash
+cd graphic-design-portfolio
+```
 
-This project is available for personal use and portfolio purposes. Feel free to customize it for your own work.
+Open `index.html` in your browser or run the project using Live Server.
 
-Designed and developed by Maryam Waqar.
+## Gallery Categories
+
+- Static Posts
+- Thumbnails
+- All Designs
+
+## Customization
+
+You can easily customize the portfolio by:
+
+- Replacing images in the `assets` folder
+- Updating project information
+- Editing colors, fonts, and animations
+- Adding new portfolio items
+
+## Author
+
+**Maryam Waqar**
+
+- Portfolio: https://maryamwaqar.netlify.app/
+- GitHub: https://github.com/maryamwaqar1305
+
+## License
+
+This project is licensed under the MIT License. Feel free to use it for learning and personal portfolio inspiration.
