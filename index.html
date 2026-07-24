@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============================================================
+       SEO — EDIT: replace name, description, and URL below
+  ============================================================ -->
+  <title>Maryam Waqar- Graphic Designer</title>
+  <meta name="description" content="Portfolio of Maryam, a graphic designer and visual creative working across social media design, thumbnails, branding, and visual storytelling." />
+  <meta name="author" content="Maryam" />
+  <meta property="og:title" content="Maryam — Graphic Designer & Visual Creative" />
+  <meta property="og:description" content="Visuals that make people stop, look, and remember." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#1A2AE6" />
+  <meta property="og:image" content="https://maryamwaqar.netlify.app/assets/preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://maryamwaqar.netlify.app/assets/preview.jpg" />
+
+  <!-- Fonts: display grotesque + editorial serif + utility mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Space+Mono:wght@400;700&family=Anton&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+<link rel="apple-touch-icon" href="assets/favicon.png" />
+</head>
+<body>
+
+  <!-- ============================================================
+       PAGE LOADER — animated entrance
+  ============================================================ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__word">MAKING</span>
+      <span class="loader__word">THINGS</span>
+      <span class="loader__word">PEOPLE</span>
+      <span class="loader__word">REMEMBER</span>
+    </div>
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+    <div class="loader__count"><span id="loaderCount">00</span></div>
+  </div>
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" data-cursor="hover">
+      M<span>.</span><!-- EDIT: your initial -->
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#work" data-cursor="hover">Work</a>
+      <a href="#static" data-cursor="hover">Static</a>
+      <a href="#thumbs" data-cursor="hover">Thumbnails</a>
+      <a href="#about" data-cursor="hover">About</a>
+      <a href="#contact" class="nav__cta" data-cursor="hover">Let's talk</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__nav" aria-label="Mobile">
+      <a href="#work"><span class="menu__idx">01</span>Work</a>
+      <a href="#static"><span class="menu__idx">02</span>Static Designs</a>
+      <a href="#thumbs"><span class="menu__idx">03</span>Thumbnails</a>
+      <a href="#experience"><span class="menu__idx">04</span>Experience</a>
+      <a href="#about"><span class="menu__idx">05</span>About</a>
+      <a href="#contact"><span class="menu__idx">06</span>Contact</a>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <!-- ============================================================
+         1. HERO
+    ============================================================ -->
+    <section class="hero" id="hero">
+      <div class="hero__marks" aria-hidden="true">
+        <span class="reg reg--tl">+</span>
+        <span class="reg reg--tr">+</span>
+        <span class="reg reg--bl">+</span>
+      </div>
+
+      <p class="hero__eyebrow reveal-up" data-delay="0">
+        <span>Graphic Designer</span> &amp; <span>Visual Creative</span>
+      </p>
+
+      <h1 class="hero__title" aria-label="Design that makes you look">
+        <span class="line"><span class="w">Design</span></span>
+        <span class="line line--indent"><span class="w">that makes</span></span>
+        <span class="line"><span class="w hero__accent">you</span> <span class="w">look</span><span class="hero__ast">*</span></span>
+      </h1>
+
+      <div class="hero__grid">
+        <p class="hero__intro reveal-up" data-delay="6">
+          <!-- EDIT: short intro -->
+          I turn my ideas into visuals that feel bold, meaningful, and hard to
+          scroll past- across social, branding, typography, and content.
+        </p>
+        <p class="hero__tag reveal-up" data-delay="7">
+          “I create visuals that make people stop, look, and remember.”
+        </p>
+      </div>
+
+      <div class="hero__actions reveal-up" data-delay="8">
+        <a href="#work" class="btn" data-cursor="hover">
+          <span>Explore my work</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <a href="#about" class="hero__scroll" data-cursor="hover" aria-label="Scroll down">
+        <span>Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Social Design</span><span class="dot">✦</span>
+        <span>Thumbnails</span><span class="dot">✦</span>
+        <span>Branding</span><span class="dot">✦</span>
+        <span>Typography</span><span class="dot">✦</span>
+        <span>Visual Storytelling</span><span class="dot">✦</span>
+        <span>Social Design</span><span class="dot">✦</span>
+        <span>Thumbnails</span><span class="dot">✦</span>
+        <span>Branding</span><span class="dot">✦</span>
+        <span>Typography</span><span class="dot">✦</span>
+        <span>Visual Storytelling</span><span class="dot">✦</span>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         2. ABOUT + PERSONAL PHOTO
+    ============================================================ -->
+    <section class="about" id="about">
+      <div class="about__num" aria-hidden="true">01</div>
+
+      <div class="about__photo-wrap">
+        <div class="about__photo" data-parallax="0.12">
+          <!-- EDIT: replace assets/my-photo.jpg with your image -->
+          <img src="assets/myphoto.png" alt="Portrait of Maryam" loading="lazy" />
+          <span class="about__photo-label">this is me haha :3</span>
+        </div>
+        <span class="about__float about__float--1" data-parallax="0.2">design ✦</span>
+        <span class="about__float about__float--2" data-parallax="0.3">is a verb</span>
+        <span class="about__badge" data-parallax="0.08">
+          Available<br/>for work
+        </span>
+      </div>
+
+      <div class="about__text">
+        <p class="about__eyebrow reveal-up">About</p>
+        <h2 class="about__lead reveal-lines">
+          Hi, I’m a graphic designer who loves turning ideas into visuals that feel
+          <em>bold</em>, <em>meaningful</em>, and <mark>memorable</mark>.
+        </h2>
+        <p class="about__body reveal-up">
+          <!-- EDIT: about me -->
+           I’ve always been someone who notices little things- a nice sky, the way sunlight falls on something, a random street that looks cinematic, or a moment that just feels worth capturing. I love clicking photos, especially ones that feel a little cinematic, editing videos, designing, and sometimes just creating things for no reason other than the fact that I enjoy it.
+
+<br>I’m not really the most confident person when it comes to interacting with people. I can be quiet and awkward at first, and expressing myself in person doesn’t always come naturally to me. But I’m learning. I’m trying to become more confident, talk to more people, try new things, and improve myself little by little. I think creativity has always been one of the easiest ways for me to express myself when words don’t really work.
+
+Also one of my biggest dreams is to travel the world someday. I want to see places I’ve only seen in pictures, walk through unfamiliar streets, experience different cultures, and capture everything through my own camera. I want to make photos and videos that remind me exactly how a place felt, not just how it looked.
+
+<br>And I absolutely love mountains. I don’t really know how to explain it, but they feel like therapy to me. The quiet, the cold air, the greenery, the feeling of being away from everything, I could probably sit there for hours and do absolutely nothing.
+
+Music is a huge part of my life too. My all-time favourite song is *Beige* by Yoke Lore. Every time I listen to it, I imagine myself somewhere peaceful, sitting beside a serene green river or lake surrounded by nature. I genuinely wish I could just sit there one day, put *Beige* on repeat, and listen to it for hours.
+
+<br>I also really love art and digital art. I’m still learning how to draw, and honestly, I’m not very good at it yet, but I still love trying. That’s probably what I love most about creativity, you don’t have to be perfect at everything you enjoy. I just like making things, experimenting, learning, and seeing where my ideas take me.
+
+I’m still figuring myself out, what I want to create, where I want to go, and who I want to become. But I know I want my life to be full of creativity, music, mountains, beautiful places, and lots and lots of memories captured along the way, hehe.
+
+        </p>
+        <ul class="about__meta reveal-up">
+          <li><span>Based</span>Remote / Delhi</li>
+          <li><span>Focus</span>Visual &amp; Graphic Design</li>
+          <li><span>Born</span>2004</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. SELECTED WORKS
+    ============================================================ -->
+    <section class="work" id="work">
+      <header class="section-head">
+        <span class="section-head__num" aria-hidden="true">02</span>
+        <h2 class="section-head__title reveal-lines">Selected<br/>Works</h2>
+        <p class="section-head__sub reveal-up">A few things I’m proud of. Hover to peek.</p>
+      </header>
+
+      <!-- Featured video — full frame. EDIT: replace assets/work-video.mp4 & poster -->
+      <article class="work__feature" data-cursor="hover">
+        <div class="work__video">
+          <video
+  src="assets/work-video.mp4"
+  poster="assets/work-video-poster.jpg"
+  autoplay muted loop playsinline controls
+  preload="metadata"
+></video>
+          <div class="work__video-grad" aria-hidden="true"></div>
+          <div class="work__video-info">
+            <h3>Motion Reel</h3>
+            <div class="work__meta"><span>Featured</span><span>2026</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Two square works below the video. EDIT each -->
+      <div class="work__grid">
+        <article class="work__item" data-cursor="view">
+          <div class="work__img"><img src="assets/omkitchen1.png" alt="Work 01" loading="lazy" /></div>
+          <div class="work__info">
+            <h3>omkitchen</h3>
+            <div class="work__meta"><span>brand campaign</span><span>2026</span></div>
+            <p class="work__client">for Omkitchen</p>
+          </div>
+        </article>
+
+        <article class="work__item" data-cursor="view">
+          <div class="work__img"><img src="assets/kleer3.PNG" alt="Work 02" loading="lazy" /></div>
+          <div class="work__info">
+            <h3>Kleer bottle</h3>
+            <div class="work__meta"><span>brand promotion</span><span>2025</span></div>
+            <p class="work__client">for Kleer.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. STATIC DESIGNS
+    ============================================================ -->
+    <section class="static" id="static">
+      <header class="section-head section-head--alt">
+        <span class="section-head__num" aria-hidden="true">03</span>
+        <h2 class="section-head__title reveal-lines">Social Media<br/><span class="outline">Visuals</span></h2>
+        <p class="section-head__sub reveal-up">Static posts built to stop the thumb.</p>
+      </header>
+
+      <div class="static__collage">
+        <!-- EDIT: replace images in assets/static-posts/ -->
+        <figure class="static__item s1" data-cursor="hover"><img src="assets/omkitchen1.png" alt="Static post 01" loading="lazy" /></figure>
+        <figure class="static__item s2" data-cursor="hover"><img src="assets/kleer1.JPG" alt="Static post 02" loading="lazy" /></figure>
+        <figure class="static__item s3" data-cursor="hover"><img src="assets/ASSIGNMENT.png" alt="Static post 03" loading="lazy" /></figure>
+        <figure class="static__item s4" data-cursor="hover"><img src="assets/post2.png" alt="Static post 04" loading="lazy" /></figure>
+        <figure class="static__item s5" data-cursor="hover"><img src="assets/kleer2.PNG" alt="Static post 05" loading="lazy" /></figure>
+        <figure class="static__item s6" data-cursor="hover"><img src="assets/post6.png" alt="Static post 06" loading="lazy" /></figure>
+      </div>
+      
+    </section>
+
+    <!-- ============================================================
+         6. THUMBNAILS
+    ============================================================ -->
+    <section class="thumbs" id="thumbs">
+      <header class="section-head">
+        <span class="section-head__num" aria-hidden="true">04</span>
+        <h2 class="section-head__title reveal-lines">Thumbnails that<br/>make you click</h2>
+      </header>
+
+      <div class="thumbs__list">
+        <!-- EDIT: replace images in assets/thumbnails/ -->
+        <article class="thumbs__row" data-cursor="hover">
+          <span class="thumbs__idx">01</span>
+          <div class="thumbs__img"><img src="assets/thumbnail5.jpeg" alt="Thumbnail 01" loading="lazy" /></div>
+          <div class="thumbs__cap"><h3>The Big Reveal</h3><p>YouTube · 2026</p></div>
+        </article>
+        <article class="thumbs__row thumbs__row--rev" data-cursor="hover">
+          <span class="thumbs__idx">02</span>
+          <div class="thumbs__img"><img src="assets/thumbnail7.png" alt="Thumbnail 02" loading="lazy" /></div>
+          <div class="thumbs__cap"><h3>Seo ranking</h3><p>YouTube · 2025</p></div>
+        </article>
+        <article class="thumbs__row" data-cursor="hover">
+          <span class="thumbs__idx">03</span>
+          <div class="thumbs__img"><img src="assets/thumbnail9.png" alt="Thumbnail 03" loading="lazy" /></div>
+          <div class="thumbs__cap"><h3>easier what you think</h3><p>YouTube · 2025</p></div>
+        </article>
+        <article class="thumbs__row thumbs__row--rev" data-cursor="hover">
+          <span class="thumbs__idx">04</span>
+          <div class="thumbs__img"><img src="assets/thumbnail12.png" alt="Thumbnail 04" loading="lazy" /></div>
+          <div class="thumbs__cap"><h3>from wealth to war</h3><p>YouTube · 2025</p></div>
+        </article>
+        <article class="thumbs__row" data-cursor="hover">
+          <span class="thumbs__idx">05</span>
+          <div class="thumbs__img"><img src="assets/thumbnail10.png" alt="Thumbnail 05" loading="lazy" /></div>
+          <div class="thumbs__cap"><h3>The Comeback</h3><p>YouTube · 2025</p></div>
+        </article>
+        <article class="thumbs__row thumbs__row--rev" data-cursor="hover">
+          <span class="thumbs__idx">06</span>
+          <div class="thumbs__img"><img src="assets/Thumbnail6.jpeg" alt="Thumbnail 06" loading="lazy" /></div>
+          <div class="thumbs__cap"><h3>No One Told You</h3><p>YouTube · 2025</p></div>
+        </article>
+        <article class="thumbs__row" data-cursor="hover">
+          <span class="thumbs__idx">07</span>
+          <div class="thumbs__img"><img src="assets/thumbnail11.png" alt="Thumbnail 07" loading="lazy" /></div>
+          <div class="thumbs__cap"><h3>Watch This First</h3><p>YouTube · 2025</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. EXPERIENCE
+    ============================================================ -->
+    <section class="exp" id="experience">
+      <header class="section-head">
+        <span class="section-head__num" aria-hidden="true">05</span>
+        <h2 class="section-head__title reveal-lines">Where I’ve<br/>worked</h2>
+      </header>
+
+      <div class="exp__list">
+        <!-- EDIT: experience entries -->
+        <article class="exp__item" data-cursor="hover">
+          <span class="exp__year">2026</span>
+          <div class="exp__body">
+            <h3>Digital Marketing Intern</h3>
+            <p class="exp__co">Omnie Solutions Pvt. Ltd · Feb–Apr 2026</p>
+            <p class="exp__desc">Worked on social media campaigns and creative marketing content for different brands, turning marketing goals into visuals that were both engaging and consistent with each brand’s identity. Alongside designing social media posts and promotional creatives using Canva, I gained hands-on knowledge of core digital marketing concepts, content strategy, branding, audience targeting, SEO, and social media marketing. I also conducted competitor analysis to understand industry trends, study what other brands were doing, identify content opportunities, and develop more effective creative strategies. Working closely with the marketing team helped me understand that good marketing is a balance of creativity and research—where every visual, message, and campaign should have a clear purpose and connect with the right audience.</p>
+            <ul class="exp__tags"><li>Social Media</li><li>Canva</li><li>Branding</li><li>Content</li></ul>
+          </div>
+        </article>
+        <article class="exp__item" data-cursor="hover">
+          <span class="exp__year">2026</span>
+          <div class="exp__body">
+            <h3>Frontend Developer Intern</h3>
+            <p class="exp__co">Foduu · Apr–Jun 2026</p>
+            <p class="exp__desc">Worked on real-world web projects where I helped transform designs and ideas into responsive, user-friendly interfaces. I focused on building and improving frontend layouts, maintaining clean visual structure, and making sure websites worked smoothly across different screen sizes. Working on live client projects gave me a better understanding of how design and development come together in production, while improving my skills in writing structured code, solving UI issues, and paying closer attention to spacing, responsiveness, interaction, and the small details that shape the overall user experience.</p>
+            <ul class="exp__tags"><li>Frontend</li><li>CSS</li><li>React</li><li>UI</li></ul>
+          </div>
+        </article>
+
+        <article class="exp__item" data-cursor="hover">
+          <span class="exp__year">2025</span>
+          <div class="exp__body">
+            <h3>Thumbnail Design Intern</h3>
+            <p class="exp__co">AI Automation Studio · Dec 2025–Feb 2026</p>
+            <p class="exp__desc">Designed engaging YouTube thumbnails for an international agency, creating visuals that needed to capture attention and communicate the idea of a video within seconds. I worked with different styles, compositions, typography, colors, and visual elements to create thumbnails that were bold, clear, and suited to the content and audience. The experience helped me understand the balance between creativity and strategy- designing not only something that looks good, but something that creates curiosity, stands out among competing content, and encourages people to click.</p>
+            <ul class="exp__tags"><li>Thumbnails</li><li>Canva</li><li>Typography</li><li>Lightroom</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. SKILLS
+    ============================================================ -->
+    <section class="skills" id="skills">
+      <div class="skills__marquee">
+        <div class="skills__track">
+          <span>Graphic Design</span><span class="o">Social Media</span><span>Thumbnails</span>
+          <span class="o">Branding</span><span>Typography</span><span class="o">Visual Communication</span>
+          <span>Creative Direction</span><span class="o">Photography</span><span>Content Design</span>
+          <span class="o">Graphic Design</span><span>Social Media</span><span class="o">Thumbnails</span>
+          <span>Branding</span><span class="o">Typography</span><span>Visual Communication</span>
+        </div>
+      </div>
+      <div class="skills__tools">
+        <p class="skills__label reveal-up">Toolkit</p>
+        <ul class="skills__tags">
+          <li data-cursor="hover">Canva</li>
+          <li data-cursor="hover">Photoshop</li>
+          <li data-cursor="hover">Figma</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. PHOTOGRAPHY
+    ============================================================ -->
+    <section class="photo" id="photography">
+      <header class="section-head section-head--alt">
+        <span class="section-head__num" aria-hidden="true">06</span>
+        <h2 class="section-head__title reveal-lines">Off the<br/><span class="outline">clock</span></h2>
+        <p class="section-head__sub reveal-up">Photography &amp; personal experiments with dazzcam. </p>
+      </header>
+      <div class="photo__strip" id="photoStrip">
+        <!-- EDIT: replace images in assets/photography/ -->
+        <figure data-cursor="hover"><img src="assets/photography/photo2.jpg" alt="Photo 01" loading="lazy" /></figure>
+        <figure data-cursor="hover"><img src="assets/photography/auto.jpg" alt="Photo 02" loading="lazy" /></figure>
+        <figure data-cursor="hover"><img src="assets/photography/shadi.jpg" alt="Photo 03" loading="lazy" /></figure>
+        <figure data-cursor="hover"><img src="assets/photography/Nightmarket.jpg" alt="Photo 04" loading="lazy" /></figure>
+        <figure data-cursor="hover"><img src="assets/photography/mom.jpg" alt="Photo 06" loading="lazy" /></figure>
+        <figure data-cursor="hover"><img src="assets/photography/mkt.jpg" alt="Photo 05" loading="lazy" /></figure>
+        <figure data-cursor="hover"><img src="assets/photography/sister.jpg" alt="Photo 07" loading="lazy" /></figure>
+        <figure data-cursor="hover"><img src="assets/photography/carride.jpg" alt="Photo 07" loading="lazy" /></figure>
+        <figure data-cursor="hover"><img src="assets/photography/pahad.jpg" alt="Photo 07" loading="lazy" /></figure>
+        <figure data-cursor="hover"><img src="assets/photography/delhi.jpg" alt="Photo 07" loading="lazy" /></figure>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. CONTACT
+    ============================================================ -->
+    <section class="contact" id="contact">
+      <div class="contact__marks" aria-hidden="true"><span class="reg">+</span><span class="reg">+</span></div>
+      <p class="contact__eyebrow reveal-up">Have an idea?</p>
+      <h2 class="contact__title reveal-lines">
+        Let’s turn it into<br/>something people<br/><em>remember.</em>
+      </h2>
+      <!-- EDIT: email -->
+      <a href="mailto:maryam.waqar198@gmail.com" class="contact__mail" data-cursor="hover">maryam.waqar198@gmail.com</a>
+
+      <ul class="contact__links">
+        <!-- EDIT: social links -->
+        <li><a href="https://www.linkedin.com/in/maryam-waqar-508a6024a/" data-cursor="hover">LinkedIn ↗</a></li>
+        <li><a href="https://discord.com/users/dr4ke69" data-cursor="hover">Discord ↗</a></li>
+        <li><a href="mailto:maryam.waqar198@gmail.com" data-cursor="hover">Email ↗</a></li>
+        <li><a href="https://in.pinterest.com/mw4336/_created/" data-cursor="hover">Pinterest ↗</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__row">
+      <span>© 2026 Maryam</span><!-- EDIT -->
+      <span>Graphic Designer &amp; Visual Creative</span>
+      <button class="footer__top" id="toTop" data-cursor="hover">
+        Back to top <span>↑</span>
+      </button>
+    </div>
+  </footer>
+  <!-- Static posts lightbox (mobile) -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Post preview">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Close">&times;</button>
+  <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
